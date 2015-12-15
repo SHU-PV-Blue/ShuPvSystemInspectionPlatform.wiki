@@ -1,1 +1,2 @@
-Welcome to the ShuPvSystemInspectionPlatform wiki!
+欢迎使用光伏发电系统实验监测平台。   
+当然主要是给任林涛学长用。(づ｡◕‿‿◕｡)づ
